@@ -1,0 +1,41 @@
+# Окружения Python
+.venv/
+venv/
+env/
+
+# Кеши и служебные файлы
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.cache/
+*.log
+
+# Исходные данные и тяжёлые промежуточные файлы
+data/
+*.xlsx
+*.xls
+*.zip
+*.gz
+*.parquet
+*.feather
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+
+# Настройки редактора и операционной системы
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Локальные секреты
+.env
+.env.*
+
+# experiments.ipynb и небольшие CSV/JSON в results сохраняются в Git.
