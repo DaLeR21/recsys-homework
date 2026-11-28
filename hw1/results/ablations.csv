@@ -1,0 +1,1 @@
+model,NDCG@10,Recall@10,Precision@10,Coverage@10,train_seconds,parameters
