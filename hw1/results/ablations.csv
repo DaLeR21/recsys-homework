@@ -1,1 +1,3 @@
 model,NDCG@10,Recall@10,Precision@10,Coverage@10,train_seconds,parameters
+FM_without_metadata,0.036525541684682535,0.018539312700024208,0.03375,0.019683947879123927,3.9531561609992423,"{""batch_size"": 2048, ""learning_rate"": 0.01, ""n_epochs"": 6, ""n_factors"": 16, ""negative_ratio"": 2, ""random_state"": 42, ""reg"": 0.0001}"
+CustomALS_same_as_iALS,0.09100416319059218,0.05603811990799065,0.07444444444444445,0.27113945106736903,0.0,"{""alpha"": 10.0, ""factors"": 32, ""iterations"": 10, ""random_state"": 42, ""reg"": 1.0}"

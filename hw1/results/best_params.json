@@ -1,0 +1,32 @@
+{
+  "ItemKNN": {
+    "k": 100,
+    "shrinkage": 10.0
+  },
+  "iALS": {
+    "factors": 32,
+    "reg": 1.0,
+    "alpha": 10.0,
+    "iterations": 10,
+    "random_state": 42
+  },
+  "EASE": {
+    "reg": 1000.0
+  },
+  "FM": {
+    "n_factors": 16,
+    "learning_rate": 0.01,
+    "n_epochs": 6,
+    "batch_size": 2048,
+    "negative_ratio": 2,
+    "reg": 0.0001,
+    "random_state": 42
+  },
+  "CustomALS": {
+    "factors": 32,
+    "reg": 1.0,
+    "alpha": 10.0,
+    "iterations": 10,
+    "random_state": 42
+  }
+}
